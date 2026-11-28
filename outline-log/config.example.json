@@ -1,0 +1,23 @@
+{
+  "outline_url": "https://YOUR-WORKSPACE.getoutline.com",
+  "api_key_command": "security find-generic-password -s outline-log -a outline -w",
+  "display_name": "",
+
+  "specstory_path": "specstory",
+  "summarizer_cmd": [
+    "claude", "-p",
+    "--model", "sonnet",
+    "--tools", "",
+    "--strict-mcp-config",
+    "--no-session-persistence",
+    "--output-format", "text"
+  ],
+  "summary_language": "",
+
+  "first_run_days": 3,
+  "min_chars": 300,
+  "active_hours": [10, 18],
+  "schedule_hours": [10, 12, 14, 16, 18],
+
+  "repos": []
+}
